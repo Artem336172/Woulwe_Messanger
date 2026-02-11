@@ -1,0 +1,42 @@
+input{
+display: block;
+background: radial-gradient(circle,rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+margin-bottom: 20px;
+width: 150px;
+/* background: rgb(176, 162, 38); */
+}
+input{
+display: block;
+margin-bottom: 20px;
+width: 150px;
+}
+body{
+background: #2f8aad;
+background: linear-gradient(90deg, rgba(47, 138, 173, 1) 0%, rgba(87, 199, 133, 1) 49%, rgba(237, 221, 83, 1) 100%);
+}
+.link{
+    position: absolute;
+    right: 20px;
+    top: -100px;
+}
+.btn{
+    position: absolute;
+    left: 165px;
+    top: 308.3px;
+}
+.messages{
+    width: 300px;
+    height: 200px;
+    background-color: #ffffff;
+    border-radius: 40px;
+    padding: 30px;
+    font-size: 30px;
+}
+p{
+    margin: 0;
+}
+.image-div {            width: 16px; height: 16px;
+    background-image: url("favicon-16x16.png");
+    background-size: cover;
+    background-position: center;
+}
